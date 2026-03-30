@@ -25,7 +25,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="container mt-4">{children}</body>
+      <body className="container">{children}</body>
     </html>
   );
 }
